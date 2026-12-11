@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foreground artwork for the adaptive launcher icon (white cap on indigo). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L86,43 L54,56 L22,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,51 L32,68 C32,75 42,80 54,80 C66,80 76,75 76,68 L76,51 L54,60 Z" />
+    <path
+        android:fillColor="#C7D2FE"
+        android:pathData="M82,45 L85,45 L85,66 L82,66 Z" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M83.5,72 m-3,0 a3,3 0,1 0,6 0 a3,3 0,1 0,-6 0" />
+</vector>

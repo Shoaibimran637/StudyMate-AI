@@ -1,0 +1,9 @@
+# Copy this file to local.properties. Android Studio creates local.properties
+# automatically with your SDK path; add the key line to that file instead.
+
+# Your Android SDK location (normally added automatically by Android Studio).
+# sdk.dir=C:\\\\Users\\\\YOUR_NAME\\\\AppData\\\\Local\\\\Android\\\\Sdk
+
+# FREE Groq API key from https://console.groq.com/keys
+# Never commit this file: local.properties is ignored by git.
+AI_API_KEY=gsk_PASTE_YOUR_FREE_GROQ_KEY_HERE

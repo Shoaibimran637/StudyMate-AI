@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  All user-facing text lives here so the app can be translated into other
+  languages without touching Kotlin code. Format placeholders use %1$d/%1$s.
+-->
+<resources>
+
+    <!-- App -->
+    <string name="app_name">StudyMate AI</string>
+    <string name="app_tagline">Study smarter, not harder</string>
+
+    <!-- General actions -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_back">Back</string>
+    <string name="action_done">Done</string>
+    <string name="action_generate">Generate</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_add">Add</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_discard">Discard</string>
+
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection. Check your network and try again.</string>
+
+    <!-- Content descriptions (screen readers) -->
+    <string name="cd_app_logo">StudyMate AI logo</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_send">Send message</string>
+    <string name="cd_profile">Open profile</string>
+    <string name="cd_add_task">Add task</string>
+    <string name="cd_add_note">Add note</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_delete_note">Delete note</string>
+    <string name="cd_flip_card">Flip flashcard</string>
+    <string name="cd_manage_subjects">Manage subjects</string>
+    <string name="cd_streak">Study streak</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_notes">Notes</string>
+
+    <!-- Splash -->
+    <string name="splash_loading">Preparing your study space…</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_badge">WELCOME TO STUDYMATE</string>
+    <string name="onboarding_title_1">Your personal AI study partner</string>
+    <string name="onboarding_body_1">Ask questions, untangle tricky topics, and turn long notes into clear summaries — anytime, for free.</string>
+    <string name="onboarding_title_2">Turn any topic into a quiz</string>
+    <string name="onboarding_body_2">Generate multiple-choice quizzes and flip-through flashcards on demand, then track your score instantly.</string>
+    <string name="onboarding_title_3">Plan, focus, and finish</string>
+    <string name="onboarding_body_3">Organize subjects and deadlines, stay on track with a pomodoro timer, and build a study streak worth bragging about.</string>
+    <string name="onboarding_name_label">What should we call you?</string>
+    <string name="onboarding_name_hint">Your first name</string>
+    <string name="onboarding_setup_title">Set up your study space</string>
+    <string name="onboarding_goal_label">Set a daily study goal</string>
+    <string name="onboarding_goal_value">%1$d minutes</string>
+    <string name="onboarding_goal_hint">You can change this later in your profile.</string>
+    <string name="onboarding_get_started">Get started</string>
+    <string name="onboarding_name_required">Please enter your name to continue.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Hi, %1$s</string>
+    <string name="dashboard_greeting_guest">Hi, learner</string>
+    <string name="dashboard_subtitle">Ready to make today count?</string>
+    <string name="dashboard_streak_title">Day streak</string>
+    <string name="dashboard_streak_subtitle">Keep the momentum going</string>
+    <string name="dashboard_streak_days">%1$d days</string>
+    <string name="dashboard_daily_goal">Daily goal</string>
+    <string name="dashboard_goal_progress">%1$d of %2$d min</string>
+    <string name="dashboard_goal_reached">Goal reached!</string>
+    <string name="dashboard_focus_minutes">Focus minutes today</string>
+    <string name="dashboard_quick_actions">Quick actions</string>
+    <string name="dashboard_action_chat">Ask AI</string>
+    <string name="dashboard_action_chat_desc">Get any topic explained</string>
+    <string name="dashboard_action_quiz">Quiz me</string>
+    <string name="dashboard_action_quiz_desc">Make flashcards or a quiz</string>
+    <string name="dashboard_action_planner">Plan it</string>
+    <string name="dashboard_action_planner_desc">Tasks and focus timer</string>
+    <string name="dashboard_action_notes">Notes</string>
+    <string name="dashboard_action_notes_desc">Write and summarize</string>
+    <string name="dashboard_today_tasks">Due today</string>
+    <string name="dashboard_no_tasks">Nothing due today. Enjoy a calm study day!</string>
+    <string name="dashboard_view_all">View all</string>
+    <string name="dashboard_study_tip_title">Study tip of the day</string>
+
+    <string-array name="study_tips">
+        <item>Explain a concept out loud as if teaching a friend — it exposes gaps fast.</item>
+        <item>Study in 25-minute focus blocks and take a real 5-minute break.</item>
+        <item>Test yourself instead of rereading. Retrieval beats recognition.</item>
+        <item>Start with the hardest subject while your energy is highest.</item>
+        <item>Summarize each page in one sentence before moving on.</item>
+        <item>Space your review across days rather than cramming one night.</item>
+        <item>Put your phone in another room during a focus session.</item>
+    </string-array>
+
+    <!-- Chat -->
+    <string name="chat_title">AI Study Assistant</string>
+    <string name="chat_subtitle">Powered by Groq AI</string>
+    <string name="chat_input_hint">Ask a question or paste your notes…</string>
+    <string name="chat_clear_title">Clear conversation?</string>
+    <string name="chat_clear_body">This removes the messages in this conversation only.</string>
+    <string name="chat_welcome_title">How can I help you study?</string>
+    <string name="chat_welcome_body">Ask for a simple explanation, paste long notes for a bulleted summary, or request practice questions.</string>
+    <string name="chat_suggestion_1">Explain photosynthesis simply</string>
+    <string name="chat_suggestion_2">Summarize these notes</string>
+    <string name="chat_suggestion_3">Make a study plan for calculus</string>
+    <string name="chat_suggestion_4">Give me practice questions on WWI</string>
+    <string name="chat_thinking">StudyMate is thinking…</string>
+    <string name="chat_empty_message">Type a question first.</string>
+    <string name="chat_error_empty_reply">The AI returned an empty answer. Please try rephrasing.</string>
+    <string name="chat_disclaimer">AI can make mistakes. Double-check important facts.</string>
+    <string name="chat_you">You</string>
+    <string name="chat_studymate">StudyMate</string>
+
+    <!-- Quiz and flashcards -->
+    <string name="quiz_title">Quiz and Flashcards</string>
+    <string name="quiz_subtitle">Instant practice from any topic or your notes</string>
+    <string name="quiz_tab_quiz">Quiz</string>
+    <string name="quiz_tab_flashcards">Flashcards</string>
+    <string name="quiz_topic_label">Topic or subject</string>
+    <string name="quiz_topic_hint">e.g. Cell biology, French Revolution</string>
+    <string name="quiz_notes_label">Your notes (optional)</string>
+    <string name="quiz_notes_hint">Paste text here to base the questions on your material</string>
+    <string name="quiz_count_label">How many?</string>
+    <string name="quiz_generate_quiz">Generate quiz</string>
+    <string name="quiz_generate_flashcards">Generate flashcards</string>
+    <string name="quiz_loading">Building your study set…</string>
+    <string name="quiz_question_counter">Question %1$d of %2$d</string>
+    <string name="quiz_flashcard_counter">Card %1$d of %2$d</string>
+    <string name="quiz_score">Score: %1$d / %2$d</string>
+    <string name="quiz_correct">Correct!</string>
+    <string name="quiz_wrong">Not quite.</string>
+    <string name="quiz_explanation">%1$s</string>
+    <string name="quiz_next">Next question</string>
+    <string name="quiz_results_title">Quiz complete</string>
+    <string name="quiz_results_score">%1$d out of %2$d correct</string>
+    <string name="quiz_results_perfect">Perfect score. You are ready!</string>
+    <string name="quiz_results_good">Strong work. Review the misses and go again.</string>
+    <string name="quiz_results_keep_going">Keep practicing — every attempt teaches you something.</string>
+    <string name="quiz_retry">Retry same set</string>
+    <string name="quiz_new_set">New study set</string>
+    <string name="quiz_see_results">See results</string>
+    <string name="quiz_flashcard_tap">Tap the card to flip it</string>
+    <string name="quiz_flashcard_previous">Previous</string>
+    <string name="quiz_flashcard_next">Next</string>
+    <string name="quiz_empty_error">Enter a topic or paste some notes first.</string>
+    <string name="quiz_generation_failed">Could not build your study set. Please try again.</string>
+    <string name="quiz_answer_label">Answer</string>
+
+    <!-- Planner -->
+    <string name="planner_title">Study Planner</string>
+    <string name="planner_subtitle">Tasks, deadlines, and focused work</string>
+    <string name="planner_add_task">Add task</string>
+    <string name="planner_section_overdue">Overdue</string>
+    <string name="planner_section_today">Today</string>
+    <string name="planner_section_upcoming">Upcoming</string>
+    <string name="planner_section_completed">Completed</string>
+    <string name="planner_section_title">%1$s · %2$d</string>
+    <string name="planner_empty_title">No tasks yet</string>
+    <string name="planner_empty_body">Add your first assignment, reading, or revision block to get started.</string>
+    <string name="planner_no_due_date">No due date</string>
+    <string name="planner_due_today">Due today</string>
+    <string name="planner_due_tomorrow">Due tomorrow</string>
+    <string name="planner_due_date">Due %1$s</string>
+    <string name="planner_overdue_date">Overdue since %1$s</string>
+    <string name="planner_priority_low">Low</string>
+    <string name="planner_priority_medium">Medium</string>
+    <string name="planner_priority_high">High</string>
+    <string name="planner_task_title_label">Task</string>
+    <string name="planner_task_title_hint">e.g. Revise chapter 4</string>
+    <string name="planner_subject_label">Subject</string>
+    <string name="planner_no_subject">General</string>
+    <string name="planner_due_date_label">Due date</string>
+    <string name="planner_pick_date">Pick a date</string>
+    <string name="planner_clear_date">Clear date</string>
+    <string name="planner_priority_label">Priority</string>
+    <string name="planner_task_title_required">Please enter a task.</string>
+    <string name="planner_delete_task_title">Delete task?</string>
+    <string name="planner_delete_task_body">This task will be removed from your planner.</string>
+    <string name="planner_subjects_title">Subjects</string>
+    <string name="planner_new_subject">New subject</string>
+    <string name="planner_subject_name_hint">Subject name</string>
+    <string name="planner_subject_name_required">Please enter a subject name.</string>
+    <string name="planner_subject_exists">That subject already exists.</string>
+    <string name="planner_subject_added">Subject added.</string>
+    <string name="planner_filter_all">All subjects</string>
+    <string name="planner_tasks_done">%1$d done</string>
+    <string name="planner_pomodoro_title">Focus timer</string>
+    <string name="planner_pomodoro_focus">Focus</string>
+    <string name="planner_pomodoro_break">Break</string>
+    <string name="planner_pomodoro_complete">Focus session complete. %1$d minutes logged!</string>
+    <string name="planner_pomodoro_break_complete">Break over. Ready for another round?</string>
+    <string name="planner_pomodoro_minutes">%1$d min</string>
+    <string name="planner_overdue">Overdue</string>
+
+    <!-- Notes -->
+    <string name="notes_title">My Notes</string>
+    <string name="notes_subtitle">Capture ideas, then summarize them</string>
+    <string name="notes_search_hint">Search notes</string>
+    <string name="notes_empty_title">No notes yet</string>
+    <string name="notes_empty_body">Tap the plus button to write your first note.</string>
+    <string name="notes_empty_search">No notes match your search.</string>
+    <string name="notes_search_empty_body">Try a different keyword, or create a new note.</string>
+    <string name="notes_ai_summary_heading">AI Summary</string>
+    <string name="notes_new">New note</string>
+    <string name="notes_edit">Edit note</string>
+    <string name="notes_untitled">Untitled note</string>
+    <string name="notes_updated">Edited %1$s</string>
+    <string name="notes_editor_title_hint">Note title</string>
+    <string name="notes_editor_content_hint">Start writing…</string>
+    <string name="notes_saved">Note saved</string>
+    <string name="notes_delete_title">Delete note?</string>
+    <string name="notes_delete_body">This note will be permanently removed.</string>
+    <string name="notes_summarize">Summarize with AI</string>
+    <string name="notes_summarizing">Summarizing…</string>
+    <string name="notes_summary_title">AI summary</string>
+    <string name="notes_insert_summary">Add summary to note</string>
+    <string name="notes_summary_added">Summary added to your note.</string>
+    <string name="notes_empty_error">Write something before summarizing.</string>
+    <string name="notes_title_required">Give your note a title first.</string>
+    <string name="notes_discard_title">Discard changes?</string>
+    <string name="notes_discard_body">Your unsaved changes will be lost.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile and goals</string>
+    <string name="profile_default_name">Learner</string>
+    <string name="profile_name_label">Your name</string>
+    <string name="profile_save_name">Save name</string>
+    <string name="profile_saved">Saved</string>
+    <string name="profile_goal_label">Daily study goal</string>
+    <string name="profile_goal_minutes">%1$d minutes</string>
+    <string name="profile_streak">Study streak</string>
+    <string name="profile_days">%1$d days</string>
+    <string name="profile_total_minutes">Total focus time</string>
+    <string name="profile_minutes">%1$d min</string>
+    <string name="profile_sessions">Focus sessions</string>
+    <string name="profile_about">About StudyMate AI</string>
+    <string name="profile_about_body">StudyMate AI is a free study companion built with Kotlin and Jetpack Compose, with AI replies from a free Groq model. Your notes and tasks stay on your device.</string>
+    <string name="profile_api_key_title">AI API key</string>
+    <string name="profile_api_key_connected">Connected</string>
+    <string name="profile_api_key_missing">Not configured</string>
+    <string name="profile_api_key_help">Add a free Groq key to local.properties, then rebuild the app.</string>
+    <string name="profile_get_key">Get a free Groq key</string>
+    <string name="profile_version">Version %1$s</string>
+    <string name="profile_goal_hint">Aim for something you can repeat every day.</string>
+
+    <!-- AI error handling -->
+    <string name="error_missing_key_title">Connect your free AI key</string>
+    <string name="error_missing_key_body">Open local.properties in the project root, set AI_API_KEY to a free Groq key from console.groq.com/keys, then rebuild the app.</string>
+    <string name="error_api_failed">The AI service could not respond. Check your connection and try again.</string>
+    <string name="error_api_safety">That request was blocked by the AI safety filter. Try rephrasing it.</string>
+    <string name="error_invalid_response">The AI reply was not in the expected format. Please try again.</string>
+    <string name="error_link">Could not open the link.</string>
+
+    <!-- Settings -->
+    <string name="cd_settings">Open settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Make StudyMate yours</string>
+
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_accent">Accent colour</string>
+    <string name="settings_font_size">Text size</string>
+    <string name="settings_font_small">Small</string>
+    <string name="settings_font_default">Default</string>
+    <string name="settings_font_large">Large</string>
+    <string name="settings_accent_indigo">Indigo</string>
+    <string name="settings_accent_violet">Violet</string>
+    <string name="settings_accent_teal">Teal</string>
+    <string name="settings_accent_amber">Amber</string>
+    <string name="settings_accent_rose">Rose</string>
+
+    <string name="settings_section_study">Study preferences</string>
+    <string name="settings_preferred_subjects">Preferred subjects</string>
+    <string name="settings_preferred_subjects_hint">Subjects you pick here pre-fill the topic on the quiz screen.</string>
+    <string name="settings_no_subjects">No subjects yet. Add some in the planner and they appear here.</string>
+    <string name="settings_difficulty">Difficulty level</string>
+    <string name="settings_difficulty_easy">Easy</string>
+    <string name="settings_difficulty_balanced">Balanced</string>
+    <string name="settings_difficulty_hard">Hard</string>
+    <string name="settings_default_questions">Default questions per quiz</string>
+    <string name="settings_default_questions_value">%1$d questions</string>
+
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_reminders_enabled">Daily reminders</string>
+    <string name="settings_reminders_enabled_desc">One notification a day, at the time you choose.</string>
+    <string name="settings_reminder_time">Reminder time</string>
+    <string name="settings_reminder_time_value">%1$s</string>
+    <string name="settings_study_reminders">Study reminders</string>
+    <string name="settings_quiz_reminders">Quiz reminders</string>
+    <string name="settings_daily_tips">Daily learning tips</string>
+    <string name="settings_notifications_blocked">Android is blocking StudyMate notifications, so reminders cannot be shown.</string>
+    <string name="settings_allow_notifications">Allow</string>
+    <string name="settings_reminders_on">Daily reminder scheduled</string>
+    <string name="settings_pick_time">Set reminder time</string>
+    <string name="settings_hour">Hour</string>
+    <string name="settings_minute">Minute</string>
+
+    <string name="settings_section_ai">AI settings</string>
+    <string name="settings_explain_answers">Explain answers</string>
+    <string name="settings_explain_answers_desc">Ask the AI for a short explanation with every generated question.</string>
+    <string name="settings_response_style">Response style</string>
+    <string name="settings_style_concise">Concise</string>
+    <string name="settings_style_balanced">Balanced</string>
+    <string name="settings_style_detailed">Detailed</string>
+    <string name="settings_active_model">Active model</string>
+    <string name="settings_active_model_desc">Tried first on every request. If it is unavailable the app falls back to the next model automatically.</string>
+
+    <string name="settings_section_about">App information</string>
+    <string name="settings_about">About StudyMate AI</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <string name="settings_terms">Terms and conditions</string>
+    <string name="settings_help">Help and support</string>
+    <string name="settings_feedback">Send feedback</string>
+    <string name="settings_terms_body">StudyMate AI is provided free of charge for personal study. AI answers can be wrong, so always check important facts against your course material or tutor. The app stores your notes, tasks and settings on this device only. Do not enter passwords, bank details or other sensitive personal information into the chat. The app may stop working if the free AI provider changes or withdraws its service.</string>
+    <string name="settings_help_body">If the AI does not answer, check your internet connection first, then confirm your Groq key is set in local.properties and the app has been rebuilt. Chat, quiz and notes all read that one key. If reminders never appear, allow notifications for StudyMate in Android settings.</string>
+    <string name="settings_open_source">StudyMate is built with Kotlin and Jetpack Compose. Your data stays on this device.</string>
+
+    <string name="settings_section_data">Account and data</string>
+    <string name="settings_profile">Your profile</string>
+    <string name="settings_profile_desc">Change your name and daily study goal.</string>
+    <string name="settings_clear_cache">Clear local cache</string>
+    <string name="settings_clear_cache_desc">Frees temporary files. Notes and tasks are not affected.</string>
+    <string name="settings_reset_preferences">Reset preferences</string>
+    <string name="settings_reset_preferences_desc">Returns theme, accent, study, AI and reminder settings to their defaults.</string>
+    <string name="settings_delete_data">Delete all notes and tasks</string>
+    <string name="settings_delete_data_desc">Removes every note and task from this device.</string>
+    <string name="settings_cache_cleared">Local cache cleared</string>
+    <string name="settings_preferences_reset">Preferences reset to defaults</string>
+    <string name="settings_data_deleted">All notes and tasks deleted</string>
+    <string name="settings_reset_title">Reset preferences?</string>
+    <string name="settings_delete_title">Delete everything?</string>
+    <string name="settings_reset_confirm_body">Theme, accent, study, AI and reminder settings return to their defaults. Your notes, tasks and profile are kept.</string>
+    <string name="settings_delete_confirm_body">Every note and task is deleted from this device. Your profile, subjects and settings stay.</string>
+    <string name="settings_feedback_subject">StudyMate AI feedback</string>
+    <string name="settings_feedback_body">Hi StudyMate team, here is my feedback: </string>
+
+    <!-- Reminder notifications -->
+    <string name="reminder_title">StudyMate AI</string>
+    <string name="reminder_study_line">Time to study — keep your streak going.</string>
+    <string name="reminder_quiz_line">Test yourself with a quick quiz.</string>
+    <string name="reminder_tips_line">A fresh study tip is waiting for you.</string>
+    <string name="reminder_channel_name">Study reminders</string>
+
+</resources>
